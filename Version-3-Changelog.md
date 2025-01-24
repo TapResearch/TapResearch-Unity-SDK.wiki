@@ -1,0 +1,119 @@
+# Changelog
+
+> <span style="background-color: #FFFF00"> **_NOTE:_** A 3.2.4 and later SDKs are available as a code-signed iOS SDK build with a PrivacyInfo.xcprivacy file.</span>
+
+## v3.6.0--rc0
+* Update iOS SDK to v3.6.0--rc1.
+  - Prevent a possible animation crash.
+* Update Android SDK to v3.5.2.
+  - Fixed edge-case crash in Survey Wall onDestroy.
+	
+## v3.5.3
+* Update Android SDK to v3.5.2.
+  - Fixed edge-case crash in Survey Wall onDestroy.
+	
+## v3.5.2
+* Update Android SDK to 3.5.1.
+  - Fixed UI insets issue in Survey Wall on devices running Android 15 (api 35)
+  - Handle onBackPressed issue when enableOnBackInvokedCallback is true on api 33+
+
+## v3.5.1
+* Update iOS SDK to 3.5.2.
+  - Surveys callback issue fixed.
+
+## v3.5.0
+* Update iOS SDK to 3.5.1.
+  - Added new callback setters for rewards and Quick Questions.
+  - Updated handling of some malformed survey URLs.
+  - Improved internal logging.
+* Update Android SDK to 3.5.0 with bridge 3.5.0.
+  - Added new callback setters for rewards and Quick Questions.
+  - Fixed parse bug when errors are reported.
+  - Improved internal logging.
+* Update included example to show reward and Quick Questions data callbacks setters.
+
+## v3.4.1
+* Add Survey Wall Preview.
+* Update iOS SDK to 3.4.1.
+* Update Android SDK to 3.4.0 wiht bridge 3.4.0.
+* Update included example to show Survey Wall Preview.
+
+## v3.2.8
+* Update iOS SDK to 3.2.10.
+
+## v3.2.7
+* Update Android SDK to 3.3.4.
+* Update iOS SDK to 3.2.8.
+* Adding isReady() call.
+
+## v3.2.6
+* Update Android SDK to 3.3.0.
+  - Ability for SDK to self-heal
+  - Handle rare error conditions gracefully, such as the unforeseen inability to create new WebView object
+  - More logging to be able to diagnose and troubleshoot mentioned conditions
+  - Add stack trace and memory snapshot to remote logger
+  - Use 'default' WebView caching to improve loadUrl performance
+
+## v3.2.5
+* Update iOS SDK to 3.2.6.
+* Update Android SDK to 3.3.0-alpha01.
+* Update included example scene and scripts.
+
+## v3.2.4
+* Send correct error packet from iOS bridge to C#.
+
+## v3.2.3
+* Update native iOS SDK to 3.2.5
+  - Code-signed iOS framework
+  - Added privacy XML to iOS framework
+  - iOS banner display fix
+  - Additional anti-fraud measures
+  - Quick questions response callback
+  - Added support for clear previous attributes
+* Android
+  - Updated to Android 3.2.8 native SDK
+  - Added support for clear previous attributes
+  
+## v3.2.1-beta2
+- Update native iOS SDK to 3.2.4.
+
+## v3.2.1-beta1
+- Update native Android SDK to 3.2.2.
+- Update native Android bridge to 3.2.1-beta.
+- Update native iOS SDK to 3.2.3.
+
+## v3.1.0-beta4
+- Update native Android SDK v3.1.1-beta3.
+- Update native iOS SDK 3.1.0-beta8.
+
+## v3.1.0-beta3
+- Update Android SDK to v3.1.0-beta12 and bridge to v3.1.0-beta8.
+- Update iOS SDK to v3.1.0-beta5.
+- Updated native and C# files to accommodate native SDK changes.
+
+## v3.1.0-beta2
+- Rebuild package to include all iOS framework files.
+
+## v3.1.0-beta1
+- Update Android SDK and bridge to v3.1.0-beta5.
+- Update iOS SDK to v3.1.0-beta2.
+- Updated native and C# files to accommodate native SDK changes.
+
+## v3.0.0-beta4
+- Update Android SDK and bridge.
+
+## v3.0.0-beta3
+- Update iOS SDK to dismiss a banner when tapping outside the banner.
+
+## v3.0.0-beta2
+* Fixed JVM and Java support for Android.
+
+## v3.0.0-beta1
+### This is a breaking change!
+* Upgrade the Android SDK to v3.0.0-beta1.
+* Upgrade the iOS SDK to v3.0.0-beta2.
+* SDK rewritten for stability, simplicity, and performance.
+* Added ability for some realtime feature updates and bug fixes.
+* Partial screen interstitials and banners.
+* Removed the need to store placement objects.
+* Improved error reporting.
