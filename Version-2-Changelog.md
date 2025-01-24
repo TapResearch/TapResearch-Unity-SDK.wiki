@@ -1,5 +1,3 @@
-# Changelog
-
 > <span style="background-color: #FFFF00"> **_NOTE:_** 2.5.18 and later Legacy 2.5.x SDKs are available as a code-signed iOS SDK build with a PrivacyInfo.xcprivacy file.</span>
 
 ## v2.5.19
