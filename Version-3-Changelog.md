@@ -1,9 +1,9 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** A 3.2.4 and later SDKs are available as a code-signed iOS SDK build with a PrivacyInfo.xcprivacy file.</span>
 
 ## v3.6.0--rc1
-• Update iOS SDK to v3.6.0--rc2.
-• Update Android SDK and bridge to v3.6.0--rc0.
-• Add hot tile and currency sale info to TRSurvey.
+* Update iOS SDK to v3.6.0--rc2.
+* Update Android SDK and bridge to v3.6.0--rc0.
+* Add hot tile and currency sale info to TRSurvey.
 
 ## v3.6.0--rc0
 * Update iOS SDK to v3.6.0--rc1.
