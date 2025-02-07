@@ -5,6 +5,11 @@
   - Prevent a possible animation crash.
 * Update Android SDK to v3.5.2.
   - Fixed edge-case crash in Survey Wall onDestroy.
+
+## v3.5.4
+* Update Android SDK to v3.5.3+
+  - Enhanced security per Google Play Store requirements.
+* Update iOS SDK to v3.5.3  
 	
 ## v3.5.3
 * Update Android SDK to v3.5.2.
