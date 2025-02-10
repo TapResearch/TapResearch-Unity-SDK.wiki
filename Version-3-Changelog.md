@@ -1,5 +1,14 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** A 3.2.4 and later SDKs are available as a code-signed iOS SDK build with a PrivacyInfo.xcprivacy file.</span>
 
+## v3.6.0--rc2
+* Android
+   * Android v3.6.0--rc1 SDK
+   * Enhanced security per Google Play Store recommendations
+   * Enhanced error handling around placement ready events
+* iOS
+   * Include iOS v3.6.0--rc3 SDK
+   * Fix an issue with Quick Question data callback that was introduced in v3.5.0.
+
 ## v3.6.0--rc1
 * Update iOS SDK to v3.6.0--rc2.
 * Update Android SDK and bridge to v3.6.0--rc0.
