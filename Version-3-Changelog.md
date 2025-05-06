@@ -5,6 +5,10 @@
    * Android v3.6.0--rc3 SDK
    * Enhanced data tracking
 
+## v3.6.0--rc4
+* iOS
+   * Enable in-line video playback in surveys.
+
 ## v3.6.0--rc2
 * Android
    * Android v3.6.0--rc1 SDK
@@ -24,6 +28,10 @@
   - Prevent a possible animation crash.
 * Update Android SDK to v3.5.2.
   - Fixed edge-case crash in Survey Wall onDestroy.
+
+## v3.5.5
+* iOS
+   * Enable in-line video playback in surveys.
 
 ## v3.5.4
 * Update Android SDK to v3.5.3+
