@@ -1,5 +1,15 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** 2.5.18 and later Legacy 2.5.x SDKs are available as a code-signed iOS SDK build with a PrivacyInfo.xcprivacy file.</span>
 
+## v2.5.21
+* iOS
+   * Enable in-line video playback in surveys.
+
+## v2.5.20
+* Android
+   * Update Android SDK to v2.5.18
+   * Fixed screen insets issue on Survey Wall for apps targeting Android Api 35+ installed on Android 15+ devices
+   * Fixed back button issue on apps targeting Api 33+ with enableOnBackInvokedCallback = true in AndroidManifest.xml
+
 ## v2.5.19
 * Upgrade the iOS SDK to v2.5.14.
 * Upgrade the Android SDK to v2.5.17.
