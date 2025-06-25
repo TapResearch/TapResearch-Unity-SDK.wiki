@@ -1,5 +1,9 @@
-Which Sdk version are you using?
+## v3.6.0 Unity Bridge
 
-[Version 3 Changelog](https://github.com/TapResearch/TapResearch-Unity-SDK/wiki/Version-3-Changelog)
+* Android
+  * Uses v3.6.0 Native Android SDK
+  * https://github.com/TapResearch/TapResearch-Android-SDK/wiki/Changelog
 
-[Version 2 Changelog](https://github.com/TapResearch/TapResearch-Unity-SDK/wiki/Version-2-Changelog)
+* iOS
+  * Uses v3.6.1 Native iOS SDK
+  * https://github.com/TapResearch/TapResearch-iOS-SDK/wiki/Changelog
