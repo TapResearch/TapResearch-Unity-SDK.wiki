@@ -1,9 +1,20 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** A 3.2.4 and later SDKs are available as a code-signed iOS SDK build with a PrivacyInfo.xcprivacy file.</span>
 
+## V3.7.1--rc0
+* Added Grant Boost feature.
+
+## v3.7.0--rc0
+* Android
+  * Added new public initialize API that does not require context or activity parameter.
+  * Updated the content provider authorities name in order to eliminate any potential conflicts/crashes.
+  * Add portrait-lock functionality for phone.
+* iOS:
+  * Add portrait-lock functionality for iPhone.
+  * Safer and stricter handling of parameters to SDK interfaces.
+
 ## v3.6.0
 * Android
   * https://github.com/TapResearch/TapResearch-Android-SDK/wiki/Changelog
-
 * iOS
   * https://github.com/TapResearch/TapResearch-iOS-SDK/wiki/Changelog
 
