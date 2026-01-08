@@ -6,7 +6,7 @@
 
 ## v3.6.3
 * Updated Android SDK to v3.6.4
-  - Bug fixes and internal optimizations 
+  - Bug fixes 
 
 ## V3.7.1--rc0
 * Added Grant Boost feature.
