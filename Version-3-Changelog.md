@@ -1,5 +1,13 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** A 3.2.4 and later SDKs are available as a code-signed iOS SDK build with a PrivacyInfo.xcprivacy file.</span>
 
+## v3.7.1--rc1
+* Updated Android SDK to v3.7.1--rc1
+  - Bug fixes and internal optimizations
+
+## v3.6.3
+* Updated Android SDK to v3.6.3
+  - Bug fixes and internal optimizations 
+
 ## V3.7.1--rc0
 * Added Grant Boost feature.
 
