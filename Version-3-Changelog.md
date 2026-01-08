@@ -5,7 +5,7 @@
   - Bug fixes and internal optimizations
 
 ## v3.6.3
-* Updated Android SDK to v3.6.3
+* Updated Android SDK to v3.6.4
   - Bug fixes and internal optimizations 
 
 ## V3.7.1--rc0
