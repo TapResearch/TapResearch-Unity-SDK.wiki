@@ -1,7 +1,7 @@
-## v3.6.0 Unity Bridge
+## v3.6.3 Unity Bridge
 
 * Android
-  * Uses v3.6.0 Native Android SDK
+  * Uses v3.6.4 Native Android SDK
   * https://github.com/TapResearch/TapResearch-Android-SDK/wiki/Changelog
 
 * iOS
