@@ -6,10 +6,12 @@
 
 ## v3.7.2--beta01
 * Updated Android SDK to v3.7.1--rc4
+   - Added 'category' field to TRSurvey
 * Updated iOS SDK to v3.7.2--beta01
    - Additional protections around displaying TapResearch content
    - Added a category value to TRSurvey
    - UI fix
+
 ## v3.7.1--rc1
 * Updated Android SDK to v3.7.1--rc1
   - Bug fixes and internal optimizations
