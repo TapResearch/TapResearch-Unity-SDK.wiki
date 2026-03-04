@@ -4,8 +4,8 @@
 * Updated Android SDK to v3.7.1--rc5
    - Bug fixes and performance improvements
 
-## v3.7.2
-* Updated iOS SDK to v3.7.2
+## v3.7.2--rc1
+* Updated iOS SDK to v3.7.2--rc1
    - Improved internal logging
 
 ## v3.7.2--beta01
