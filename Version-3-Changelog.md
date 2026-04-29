@@ -2,6 +2,8 @@
 
 ## v3.8.0--beta01
 * Updated Android SDK to v3.8.0--beta02
+   - Edge-to-edge Survey Wall
+   - Internal improvements
 * Updated Android bridge to v3.8.0--beta01
 * Updated iOS SDK to v3.8.0--beta02
    - Internal improvements.
