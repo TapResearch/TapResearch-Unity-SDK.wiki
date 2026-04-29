@@ -4,6 +4,7 @@
 * Updated Android SDK to v3.8.0--beta02
 * Updated Android bridge to v3.8.0--beta01
 * Updated iOS SDK to v3.8.0--beta02
+   - Internal improvements.
 
 ## v3.7.2
 * Updated Android SDK to v3.7.2
