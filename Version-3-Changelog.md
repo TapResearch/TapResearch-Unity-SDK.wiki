@@ -1,5 +1,12 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** A 3.2.4 and later SDKs are available as a code-signed iOS SDK build with a PrivacyInfo.xcprivacy file.</span>
 
+## v3.8.0--rc0
+* Updated Android SDK to v3.8.0--rc1
+   - Internal improvements.
+* Updated Android bridge to v3.8.0--rc1
+* Updated iOS SDK to v3.8.0--rc0
+   - Internal improvements.
+
 ## v3.8.0--beta01
 * Updated Android SDK to v3.8.0--beta02
    - Edge-to-edge Survey Wall
