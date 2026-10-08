@@ -1,5 +1,16 @@
 > <span style="background-color: #FFFF00"> **_NOTE:_** A 3.2.4 and later SDKs are available as a code-signed iOS SDK build with a PrivacyInfo.xcprivacy file.</span>
 
+## v3.8.1--beta01
+* Updated Android and iOS SDKs with profile qualifications feature.
+* Android SDK, bridge and iOS SDK to v3.8.1--beta01
+
+## v3.8.0--rc1
+* Update Android SDK to v3.8.0--rc2
+   - Internal improvements.
+* Update Android bridge to v3.8.0--rc1
+* Update iOS SDK to v3.8.0--rc1
+   - Fix for show survey with custom parameters.
+
 ## v3.8.0--rc0
 * Updated Android SDK to v3.8.0--rc1
    - Internal improvements.
